@@ -1,0 +1,12 @@
+.env
+.venv/
+agenticai/
+__pycache__/
+*.pyc
+credentials.json
+
+# Generated project data
+data/
+
+# Log files
+*.log
